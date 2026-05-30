@@ -100,5 +100,5 @@ Adopt is released under the MIT License. See the [LICENSE](LICENSE.md) file for 
 
 For questions or feedback regarding Adopt, please contact me at:
 
-- **Email**: [sikarwarshailee@gmail.com](mailto:sikarwarshailee@gmail.com)
-- **GitHub Profile**: [shaileeee](https://github.com/shaileeee)
+- **Email**: [raohappy2003@gmail.com](mailto:raohappy2003@gmail.com)
+- **GitHub Profile**: [harshydv2003](https://github.com/harshydv2003)
